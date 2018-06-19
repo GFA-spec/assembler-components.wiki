@@ -28,3 +28,7 @@ AssemblerFlow builds pipelines of tools for genome assembly. "A Nextflow pipelin
 # Data
 
 [Unicycler sample data](https://github.com/rrwick/Unicycler/tree/master/sample_data)
+
+# Pre-requisites
+
+Some familiarity with genome assembly. No need for prior knowledge in AssemblerFlow or NextFlow: they can be learned during the hackathon.
