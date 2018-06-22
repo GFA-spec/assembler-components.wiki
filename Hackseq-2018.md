@@ -2,6 +2,8 @@
 
 Genome sequencing yields many short reads of DNA from a genome. Genome assembly attempts to reconstruct the original genome from these reads. Most genome assembler software tools are pipelines of many stages. It's not however typical to mix and match stages from different tools. Our Hackseq project aims to create a better assembly tool by mixing and matching components of various assembly tools.
 
+We will work together to create modular assembler components for AssemblerFlow, a tool which builds pipelines of tools for genome assembly using Nextflow. Each participant will create and run a genome assembly pipeline using AssemblerFlow. We will assess the quality of each assembly, using Quast. Finally, we'll create a leader board of awesomeness to compare the assembly results!
+
 # Plan
 
 Create assembler components for [AssemblerFlow](https://github.com/assemblerflow/flowcraft).
@@ -15,15 +17,11 @@ Bake off!
 
 - Each participant will create and run an AssemblerFlow pipeline
 - Assess the quality of each assembly (using Quast)
-- Create a leader board of awesomeness! (using R Shiny or Flexdashboard)
+- Create a leader board of awesomeness! (using [RStudio](https://www.rstudio.org)'s [Shiny](https://shiny.rstudio.com) or [Flexdashboard](https://rmarkdown.rstudio.com/flexdashboard/))
 
 # Tools
 
-AssemblerFlow builds pipelines of tools for genome assembly. "A Nextflow pipeline assembler for genomics. Pick your modules. Assemble them. Run the pipeline."
-
-- [AssemblerFlow](https://github.com/assemblerflow/flowcraft)
-- [Nextflow](https://www.nextflow.io)
-- [RStudio](https://www.rstudio.org)
+[AssemblerFlow](https://github.com/assemblerflow/flowcraft) builds pipelines of tools for genome assembly. "A [Nextflow](https://www.nextflow.io) pipeline assembler for genomics. Pick your modules. Assemble them. Run the pipeline."
 
 # Data
 
